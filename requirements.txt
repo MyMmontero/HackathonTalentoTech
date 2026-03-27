@@ -1,0 +1,15 @@
+# Requisitos del sistema (Entorno Node.js)
+# Nota: Este proyecto utiliza TypeScript/React en lugar de Python/Streamlit
+# para asegurar compatibilidad total con el entorno de Cloud Run de AI Studio.
+
+papaparse
+plotly.js-dist-min
+react-plotly.js
+lodash
+date-fns
+clsx
+tailwind-merge
+@google/genai
+firebase
+lucide-react
+motion

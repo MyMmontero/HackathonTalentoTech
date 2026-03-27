@@ -1,0 +1,5 @@
+{
+  "name": "Marketing Full",
+  "description": "Conversational AI co-pilot for analyzing web behavior data from Microsoft Clarity, providing actionable business insights.",
+  "requestFramePermissions": []
+}
